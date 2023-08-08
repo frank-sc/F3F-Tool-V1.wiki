@@ -34,6 +34,7 @@ The sensor is simply connected to the receivers 'ext' slot, what might bring the
 
 Here some pics of my installation in a Freestyler 5/6 fuselage. You might have to move the servos about 2 cm backward, or you can use a short battery (like 2 * 18500 cells)
 
-![Sensor01](images/Sensor01.jpg)
-![Sensor02](images/Sensor02.jpg)
-![Sensor03](images/Sensor03.jpg)
+![Sensor01](/images/Sensor01.jpg)
+
+![Sensor02](/images/Sensor02.jpg)
+![Sensor03](/images/Sensor03.jpg)
